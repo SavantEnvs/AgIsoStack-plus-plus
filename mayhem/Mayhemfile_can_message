@@ -1,0 +1,9 @@
+project: savantenvs/AgIsoStack-plus-plus
+target: fuzz_can_message
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_can_message/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_can_message
+    libfuzzer: true
+    timeout: 30

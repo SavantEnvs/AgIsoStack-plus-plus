@@ -1,0 +1,9 @@
+project: savantenvs/AgIsoStack-plus-plus
+target: fuzz_ddop
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ddop/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ddop
+    libfuzzer: true
+    timeout: 30

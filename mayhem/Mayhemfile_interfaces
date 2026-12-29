@@ -1,0 +1,9 @@
+project: savantenvs/AgIsoStack-plus-plus
+target: fuzz_interfaces
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_interfaces/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_interfaces
+    libfuzzer: true
+    timeout: 30
